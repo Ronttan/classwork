@@ -35,7 +35,7 @@ int main()
     {
         for(j=i+1;j<10;j++)
         {
-            if(b[j]<b[j+1])
+            if(b[j]>b[j+1])
             {
                empty2=b[i];
                b[i]=b[j];
@@ -44,14 +44,14 @@ int main()
         }
     }
     print_a(b,10);
-    printf("用改进的选择排序完成将它们从大到小排序输出有:\n");
+    printf("用改进的选择排序完成将它们从小到大排序输出有:\n");
     int k;
     for(i=0;i<9;i++)
     {
         k=i;
         for(j=i+1;j<10;j++)
         {
-            if(c[j]<c[k])
+            if(c[j]>c[k])
             {
                k=j;
             }

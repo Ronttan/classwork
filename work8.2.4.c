@@ -11,7 +11,7 @@ int main()
         {
             for(j=0;j<9-i;j++)
             {
-                if(a[j]<=a[j+1])
+                if(a[j]>=a[j+1])
                 {
                     n=a[j+1];
                     a[j+1]=a[j];

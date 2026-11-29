@@ -2,7 +2,7 @@
 void print_a(int a[],int n);
 int main()
 {
-    int a[10],b[10],c[10],i,j,empty;
+    int a[10],b[10],c[10],i,j,empty1,empty2,empty3;
     printf("请输入10个数字:\n");
     for(i=0;i<10;i++)
     {
@@ -18,9 +18,9 @@ int main()
         {
             if(a[j]<a[j+1])
             {
-                empty=a[j];
+                empty1=a[j];
                 a[j]=a[j+1];
-                a[j+1]=empty;
+                a[j+1]=empty1;
                 flag=1;
             }
         }
@@ -37,9 +37,9 @@ int main()
         {
             if(b[j]<b[j+1])
             {
-               empty=b[i];
+               empty2=b[i];
                b[i]=b[j];
-               b[j]=empty;
+               b[j]=empty2;
             }
         }
     }
@@ -58,9 +58,9 @@ int main()
         }
         if(k!=i)
         {
-            empty=c[i];
+            empty3=c[i];
             c[i]=c[j];
-            c[j]=empty;
+            c[j]=empty3;
         }
     }
     print_a(c,10);

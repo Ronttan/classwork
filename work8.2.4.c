@@ -1,0 +1,45 @@
+#include<stdio.h>
+int main()
+{
+    int a[15],i,j,n,m,min;
+    printf("请输入10个数字:\n");
+    for(i=0;i<10;i++)
+    {
+        scanf("%d",&a[i]);
+    }    
+    for(i=0;i<9;i++)
+        {
+            for(j=0;j<9-i;j++)
+            {
+                if(a[j]<=a[j+1])
+                {
+                    n=a[j+1];
+                    a[j+1]=a[j];
+                    a[j]=n;
+                }
+            }
+        }
+    printf("将它们从小到大排序后输出为:");
+    for(i=0;i<10;i++)
+    {
+        printf("%-4d",a[i]);
+    }
+    printf("\n");
+    printf("请再输入一个数字加入这个数组:\n");
+    scanf("%d",&m);
+    min=m;
+    for(i=0;i<10;i++)
+    {
+        if(min<a[10-i])
+        {
+            a[10-i+1]=a[10-i];
+            a[10-i]=min; 
+        }
+    }
+    printf("再次排序后的数组为:\n");
+    for(i=0;i<10;i++)
+    {
+        printf("%-5d",a[i]);
+    }
+    printf("\n");
+}

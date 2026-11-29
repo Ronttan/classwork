@@ -15,7 +15,7 @@ int main()
     {
         for(j=0;j<5;j++)
         {
-            printf("%-4d",&a[i][j]);
+            printf("%-4d",a[i][j]);
         }
         printf("\n");
     }
@@ -30,11 +30,11 @@ int main()
     {
         for(j=0;j<5;j++)
         {
-            printf("%-4d",&a[i][j]);
+            printf("%-4d",a[i][j]);
         }
         printf("\n");
     }
-    int b[5][5];
+    float b[5][5];
     for(i=0;i<5;i++)
     {
         for(j=0;j<5;j++)
@@ -42,12 +42,12 @@ int main()
             b[i][j]=a[i][i]*1.0/a[i][j];
         }
     }
-    printf("用对角线(指矩阵的左上角到右下角的对角线)上的元素分别去除相应行的元素,又形成一个新的矩阵a如下:");
+    printf("用对角线(指矩阵的左上角到右下角的对角线)上的元素分别去除相应行的元素,又形成一个新的矩阵a如下:\n");
     for(i=0;i<5;i++)
     {
         for(j=0;j<5;j++)
         {
-            printf("%-4d",b[i][j]);
+            printf("%.2f",b[i][j]);
         }
         printf("\n");
     }

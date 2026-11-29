@@ -1,0 +1,54 @@
+#include<stdio.h>
+int main()
+{
+    int a[5][5],i,j,n;
+    printf("请输入矩阵a(5行5列):\n");
+    for(i=0;i<5;i++)
+    {
+        for(j=0;j<5;j++)
+        {
+            scanf("%d",&a[i][j]);
+        }
+    }
+    printf("输入的矩阵a(5行5列)如下:\n");
+    for(i=0;i<5;i++)
+    {
+        for(j=0;j<5;j++)
+        {
+            printf("%-4d",&a[i][j]);
+        }
+        printf("\n");
+    }
+    printf("将a的第2行和第5行元素对调后,形成新的矩阵a为:\n");
+    for(j=0;j<5;j++)
+    {
+        n=a[2][j];
+        a[2][j]=a[5][j];
+        a[5][j]=n;
+    }
+    for(i=0;i<5;i++)
+    {
+        for(j=0;j<5;j++)
+        {
+            printf("%-4d",&a[i][j]);
+        }
+        printf("\n");
+    }
+    int b[5][5];
+    for(i=0;i<5;i++)
+    {
+        for(j=0;j<5;j++)
+        {
+            b[i][j]=a[i][i]*1.0/a[i][j];
+        }
+    }
+    printf("用对角线(指矩阵的左上角到右下角的对角线)上的元素分别去除相应行的元素,又形成一个新的矩阵a如下:");
+    for(i=0;i<5;i++)
+    {
+        for(j=0;j<5;j++)
+        {
+            printf("%-4d",b[i][j]);
+        }
+        printf("\n");
+    }
+}

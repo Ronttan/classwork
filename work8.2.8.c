@@ -35,7 +35,7 @@ int main()
     {
         for(j=i+1;j<10;j++)
         {
-            if(b[j]>b[i])
+            if(b[j]<b[i])
             {
                empty2=b[i];
                b[i]=b[j];

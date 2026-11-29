@@ -1,33 +1,50 @@
-#include<stdio.h>
-int IsPrime(int* data, int* primes,int len);
+#include <stdio.h>
+int IsPrime(int *data, int *primes, int len);
 int main()
 {
-    int data[1024],i,primes,len;
-    for(i=0;i<1024;i++)
+    int data[1024], primes[1024], n, i, prime_count;
+    printf("请输入整数个数 n (n<=1024): ");
+    scanf("%d", &n);
+    printf("请输入 %d 个整数:\n", n);
+    for(i = 0; i < n; i++)
     {
-        data[i]=i+1;
+        scanf("%d", &data[i]);
     }
-    int IsPrime(data,primes,len);
-    printf("在一个数组data中存放n(n<=1024)个整数，该数组中素数有\n");
-    for(i=0;i<1024;i++)
+    prime_count = IsPrime(data, primes, n);
+    printf("数组中的素数有:\n");
+    for(i = 0; i < prime_count; i++) 
     {
-        printf("%d ",primes);
+        printf("%d ", primes[i]);
     }
-    printf("\n统计出素数的个数为%d\n",len);
+    printf("\n统计出素数的个数为: %d\n", prime_count);
 }
-int IsPrime(int* data, int* primes,int len)
+int IsPrime(int *data, int *primes, int len) 
 {
-    len=0;
-    for(int i=1;i<1024;i++)
-    {
-        if(*data%(i+1)!=0)
+    int count = 0, i, j, is_prime;    
+    for(i = 0; i < len; i++) {
+        int num = data[i];
+        is_prime = 1;
+        if(num <= 1) 
         {
-            break;
+            is_prime = 0;
         }
-        else
+        else 
         {
-            len++;
-            primes[len-1]=&data[i];
+            for(j = 2; j < num; j++) 
+            {
+                if(num % j == 0) 
+                {
+                    is_prime = 0;
+                    break;
+                }
+            }
+        }
+        
+        if(is_prime == 1) 
+        {
+            primes[count] = num;
+            count++;
         }
     }
+    return count;
 }

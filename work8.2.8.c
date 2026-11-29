@@ -7,16 +7,16 @@ int main()
     for(i=0;i<10;i++)
     {
         scanf("%d",&a[i]);
+        b[i]=a[i];
+        c[i]=a[i];
     }
-    b[10]=a[10];
-    c[10]=a[10];
     printf("用改进的冒泡排序完成将它们从小到大排序输出有:\n");
     for(i=0;i<9;i++)
     {
         int flag=0;
         for(j=0;j<9-i;j++)
         {
-            if(a[j]<a[j+1])
+            if(a[j]>a[j+1])
             {
                 empty1=a[j];
                 a[j]=a[j+1];
@@ -59,8 +59,8 @@ int main()
         if(k!=i)
         {
             empty3=c[i];
-            c[i]=c[j];
-            c[j]=empty3;
+            c[i]=c[k];
+            c[k]=empty3;
         }
     }
     print_a(c,10);

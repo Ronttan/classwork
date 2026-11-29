@@ -7,7 +7,7 @@ int main()
     printf("请输入5个学生的3门功课的成绩:\n");
     for(i=0;i<5;i++)
     {
-        for(j=0;j<2;j++)
+        for(j=0;j<3;j++)
         {
            scanf("%d",&a[i][j]); 
         }

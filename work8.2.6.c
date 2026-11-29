@@ -22,9 +22,9 @@ int main()
     printf("将a的第2行和第5行元素对调后,形成新的矩阵a为:\n");
     for(j=0;j<5;j++)
     {
-        n=a[2][j];
-        a[2][j]=a[5][j];
-        a[5][j]=n;
+        n=a[1][j];
+        a[1][j]=a[4][j];
+        a[4][j]=n;
     }
     for(i=0;i<5;i++)
     {
@@ -47,7 +47,7 @@ int main()
     {
         for(j=0;j<5;j++)
         {
-            printf("%.2f",b[i][j]);
+            printf("%.2f  ",b[i][j]);
         }
         printf("\n");
     }

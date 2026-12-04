@@ -9,7 +9,7 @@ int main()
     scanf("%f %f",a,b);
     sum=Sum(a,b);
     product=Product(a,b);
-    printf("两个数的和为%.3f乘积为%.3f",sum,product);
+    printf("两个数的和为%.3f乘积为%.3f\n",sum,product);
 }
 
 float Sum(float*a,float*b)

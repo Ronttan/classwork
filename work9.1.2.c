@@ -12,7 +12,7 @@ int main()
 int GreatestCommonDenominator(int intPositiveNumberA,int intPositiveNumberB)
 {
     int n=0;
-    while(n!=0)
+    while(intPositiveNumberB!=0)
     {
         n=intPositiveNumberA%intPositiveNumberB;
         intPositiveNumberA=intPositiveNumberB;

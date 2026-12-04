@@ -6,17 +6,17 @@ int main()
     printf("请输入两个正整数,按照从大到小的顺序输入\n");
     scanf("%d %d",&intPositiveNumberA,&intPositiveNumberB);
     n=GreatestCommonDenominator(intPositiveNumberA,intPositiveNumberB);
-    printf("这两个数字的最大公约数为%d",n);
+    printf("这两个数字的最大公约数为%d\n",n);
 }
 
 int GreatestCommonDenominator(int intPositiveNumberA,int intPositiveNumberB)
 {
-    int n;
+    int n=0;
     while(n!=0)
     {
         n=intPositiveNumberA%intPositiveNumberB;
         intPositiveNumberA=intPositiveNumberB;
         intPositiveNumberB=n;
     }
-    return intPositiveNumberB;
+    return intPositiveNumberA;
 }

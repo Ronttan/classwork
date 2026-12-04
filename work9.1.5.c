@@ -4,7 +4,7 @@ int main()
 {
     int Number,n;
     printf("请输入一个正整数:\n");
-    scanf("%d",Number);
+    scanf("%d",&Number);
     n=isOdd_or_Even(Number);
     if(n==0)
     {

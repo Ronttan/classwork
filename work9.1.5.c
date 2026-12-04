@@ -8,15 +8,15 @@ int main()
     n=isOdd_or_Even(Number);
     if(n==0)
     {
-        printf("该正整数为偶数");
+        printf("该正整数为偶数\n");
     }
     else if(n>0)
     {
-        printf("该正整数为奇数");
+        printf("该正整数为奇数\n");
     }    
     else
     {
-        printf("您输入的并非正整数");
+        printf("您输入的并非正整数\n");
     }
 }
 

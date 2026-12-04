@@ -10,5 +10,5 @@ void main()
 {
 	int x=1,y=2;
 	fun(&y,&x);
-	printf("%d  %d",x,y);
+	printf("%d  %d\n",x,y);
 }

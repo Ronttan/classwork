@@ -2,9 +2,8 @@
 double Power(double a,int b);
 int main()
 {
-    double x;
+    double x,r;
     int m;
-    long r;
     printf("输入一个实数x和正整数m:\n");
     scanf("%lf %d",&x,&m);
     r=Power(x,m);

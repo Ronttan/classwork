@@ -12,7 +12,7 @@ int main()
 int Fibonacci(int n)
 {
     int a,b,c,i;
-    for(i=3;i<=n;i++)
+    for(i=2;i<=n;i++)
     {
         c=a+b;
         a=b;

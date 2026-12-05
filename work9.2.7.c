@@ -7,7 +7,7 @@ int main()
     printf("输入一个实数x和正整数m:\n");
     scanf("%lf %d",&x,&m);
     r=Power(x,m);
-    printf("这个实数x的m次幂为%ld\n",r);
+    printf("这个实数x的m次幂为%lf\n",r);
 }
 
 double Power(double x,int m)

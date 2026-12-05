@@ -2,18 +2,19 @@
 #include <stdio.h>
 long fun (int k)
 {
-    int n=1;
+    int i,n=1;
 	if(k>0)
     {
-        for(int i=1;i<=k;i++)
+        for(i=1;i<=k;i++)
         {
             n*=i;
         }
     }
     else if (k==0)
     {
-        n=0;
+        n=1;
     }
+    return n;
 }
 void main()
 {

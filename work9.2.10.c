@@ -9,7 +9,7 @@ int main()
     *pDay=&day;
     printf("请输入一个yyyymmdd形式的与日期有关的整数(如20070412):\n");
     scanf("%d",&intDateNumber);
-    void date(intDateNumber,pMonth,pDay,pYear);
+    date(intDateNumber,pMonth,pDay,pYear);
     printf("%d年%d月%d日",pYear,pMonth,pDay);
 }
 

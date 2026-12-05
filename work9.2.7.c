@@ -13,14 +13,15 @@ int main()
 double Power(double x,int m)
 {
     int i;
-    long r,n=1;
+    double n=1.0;
+    double r;
     if(m>0)
     {
         if(x!=0)
         {
             for(i=1;i<=m;i++)
             {
-                n*=x*1.0;
+                n*=x;
             }
             r=n;
         }
@@ -37,9 +38,9 @@ double Power(double x,int m)
     {
         if(x!=0)
         {
-            for(i=1;i<=m;i++)
+            for(i=1;i<=(-1*m);i++)
             {
-                n*=x*1.0;
+                n*=x;
             }
             r=1.0/n;
 

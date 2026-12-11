@@ -6,8 +6,8 @@ int main()
     int lower=0;
     int i=0;
     printf("请输入任意字符串:\n");
-    scanf("%c",&a);
-    while(a[i]!=0)
+    scanf("%s",a);
+    while(a[i]!='\0')
     {
         if(a[i]>='A' && a[i]<='Z')
         {

@@ -11,13 +11,13 @@ int main()
     str=strlen(s2);
     if(str>0 && s2[str-1]=='\n')
     {
-        s2[str-1]=='\0';
+        s2[str-1]='\0';
     }
-    while(s2[i]='\0')
+    while(s2[i]!='\0')
     {
         s1[i]=s2[i];
         i++;
     }
-    s1[i]='\n';
+    s1[i]='\0';
     printf("将字符数组s2中的全部字符复制到字符数组s1中,所得s1为:\n%s\n",s1);
 }

@@ -5,7 +5,7 @@ void main()
     char s[120] ;
     printf ( "Enter a string.\n") ;
     scanf( "%s", s );
-    while ('a'<s[i] && s[i]<'z') 
+    while (s!='\0') 
     {
         if ('A'<=s[i] && s[i]<='Z')
         {

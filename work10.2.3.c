@@ -18,7 +18,7 @@ void stringInvert(char *str)
     len=strlen(str);
     if(len!=0 && str[len-1]=='\n')
     {
-        str[len-1]=='\0';
+        str[len-1]='\0';
     }
     j=len-1;
     for(i=0;i<len;i++)
@@ -30,5 +30,5 @@ void stringInvert(char *str)
             break;
         }
     }
-    str=str1;
+    *str=*str1;
 }

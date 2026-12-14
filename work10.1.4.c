@@ -7,6 +7,10 @@ int main()
     printf("请输入一串字符a:\n");
     fgets(a,100,stdin);
     len=strlen(a);
+    if(len>0 && a[len-1]==0)
+    {
+        a[len-1]='\0';
+    }
     for(i=0;i<len-1;i++)
     {
         for(j=0;j<len-1-i;j++)

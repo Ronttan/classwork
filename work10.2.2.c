@@ -28,7 +28,6 @@ int main()
 void stringContact(char *str1, char *str)
 {
     int i,j,n,m;
-    char *str2;
     m=0;
     j=strlen(str);
     i=strlen(str1);

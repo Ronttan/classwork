@@ -13,22 +13,20 @@ int main()
 
 void stringInvert(char *str)
 {
-    char*str1;
+    char str1[100];
     int i,j,len;
     len=strlen(str);
     if(len!=0 && str[len-1]=='\n')
     {
         str[len-1]='\0';
+        len--;
     }
     j=len-1;
     for(i=0;i<len;i++)
     {
         str1[j]=str[i];
         j--;
-        if(j==0)
-        {
-            break;
-        }
     }
-    *str=*str1;
+    str1[len]='\0';
+    strcpy(str,str1);
 }

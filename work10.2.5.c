@@ -33,11 +33,11 @@ void strStatistics (char strings[],int pNum[])
     }
     for(;i<len;i++)
     {
-        if(strings[i]>='a' || strings[i]<='z' || strings[i]>='A' || strings[i]<='Z')
+        if(strings[i]>='a' && strings[i]<='z' && strings[i]>='A' && strings[i]<='Z')
         {
             a++;
         }
-        else if(strings[i]>='0' || strings[i]<='9')
+        else if(strings[i]>='0' && strings[i]<='9')
         {
             b++;
         }

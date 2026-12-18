@@ -6,15 +6,15 @@ int main()
     int Data[100];
     int *data=Data;
     int Max;
-    int *max=Max;
+    int *max=&Max;
     int Min;
-    int *min=Min;
+    int *min=&Min;
     printf("请选择要输入数字的个数:\n");
     scanf("%d",&len);
     printf("请输入%d个数:\n",len);
     for(int i=0;i<len;i++)
     {
-        scanf("%d",data[i]);
+        scanf("%d",&data[i]);
     }
     MaxAndMin(data,max,min,len);
     printf("这组数字中,最大值为%d,最小值为%d\n",*max,*min);

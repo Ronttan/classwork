@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<string.h>
-void strcpy(char *to,char *from);
+void my_strcpy(char *to,char *from);
 int main()
 {
     char From[1024],To[1024];
@@ -10,16 +10,17 @@ int main()
     fgets(from,1024,stdin);
     to[strcspn(to,"\n")]='\0';
     from[strcspn(from,"\n")]='\0';
-    strcpy(to,from);
+    my_strcpy(to,from);
     printf("将字符串from复制到字符串to后有:\n%s\n",to);
 }
 
-void strcpy(char *to,char *from)
+void my_strcpy(char *to,char *from)
 {
     while(*from!='\0')
     {
-        *from=*to;
+        *to=*from;
         from++;
         to++;
     }
+    *to='\0';
 }
